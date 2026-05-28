@@ -1,0 +1,390 @@
+/* ============================================================
+   style.css — The Fight Club
+   Improved styling using CSS concepts from course material:
+   - External CSS, selectors, classes, IDs
+   - font-family, font-size, font-weight, font-style
+   - color, background-color, background-image
+   - text-align, text-decoration, text-indent
+   - Grouping selectors, body styles, form control styling
+   ============================================================ */
+
+/* ── Body ─────────────────────────────────────────────────── */
+body {
+    background-color: #1a1a1a;
+    font-family: Helvetica, serif;
+    color: #e8e8e8;
+    font-size: 13pt;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+#header {
+    background-color: #8b0000;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 6px solid #cc0000;
+}
+
+#header h1 {
+    font-family: Helvetica, Courier, monospace;
+    font-size: 30pt;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 4px;
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0;
+}
+
+/* ── Navigation ───────────────────────────────────────────── */
+#nav {
+    background-color: #2a2a2a;
+    font-size: 13pt;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 3px solid #8b0000;
+}
+
+#nav a {
+    color: #e8e8e8;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 28px;
+    display: inline-block;
+    font-family: Helvetica, Courier, monospace;
+    font-size: 12pt;
+    letter-spacing: 2px;
+}
+
+#nav a:hover {
+    color: #cc0000;
+    background-color: #3a3a3a;
+    text-decoration: underline;
+}
+
+/* ── Sections ─────────────────────────────────────────────── */
+.section {
+    background-color: #242424;
+    margin: 24px auto;
+    padding: 28px 36px;
+    width: 85%;
+    border-left: 5px solid #8b0000;
+}
+
+.section h2 {
+    font-family: Helvetica, Courier, monospace;
+    font-size: 18pt;
+    color: #cc0000;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-bottom: 12px;
+}
+
+.section h3 {
+    font-family: Helvetica, serif;
+    font-size: 14pt;
+    color: #d4af37;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.section p {
+    font-size: 12pt;
+    line-height: 1.7;
+    color: #cccccc;
+    text-indent: 20px;
+}
+
+/* ── Lists ────────────────────────────────────────────────── */
+ul {
+    list-style-type: square;
+    color: #cccccc;
+    font-size: 12pt;
+    line-height: 1.8;
+}
+
+ol {
+    list-style-type: decimal;
+    color: #cccccc;
+    font-size: 12pt;
+    line-height: 1.8;
+}
+
+/* ── Tables ───────────────────────────────────────────────── */
+table {
+    background-color: #2e2e2e;
+    border-collapse: collapse;
+    font-size: 11pt;
+    color: #dddddd;
+    margin-top: 14px;
+}
+
+th {
+    background-color: #8b0000;
+    color: #ffffff;
+    font-family: Helvetica, Courier, monospace;
+    font-size: 11pt;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+    padding: 10px 16px;
+    border-bottom: 2px solid #cc0000;
+}
+
+td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #3a3a3a;
+    color: #cccccc;
+}
+
+tr:hover {
+    background-color: #333333;
+}
+
+/* ── Highlight class ──────────────────────────────────────── */
+.highlight {
+    background-color: #8b0000;
+    color: #ffffff;
+    font-style: italic;
+    font-weight: bold;
+    padding: 4px 8px;
+}
+
+/* ── Links ────────────────────────────────────────────────── */
+a {
+    color: #cc0000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff4444;
+    text-decoration: underline;
+}
+
+/* ── Horizontal rule ──────────────────────────────────────── */
+hr {
+    border: none;
+    border-top: 2px solid #8b0000;
+    margin: 20px auto;
+    width: 85%;
+}
+
+/* ── Fieldset / Form ──────────────────────────────────────── */
+fieldset {
+    background-color: #2e2e2e;
+    border: 2px solid #8b0000;
+    padding: 20px 28px;
+}
+
+legend {
+    font-family: Helvetica, Courier, monospace;
+    font-size: 13pt;
+    color: #cc0000;
+    font-weight: bold;
+    padding: 0 10px;
+    letter-spacing: 2px;
+}
+
+label {
+    font-weight: bold;
+    color: #d4af37;
+    font-size: 11pt;
+    font-family: Helvetica, Courier, monospace;
+}
+
+/* Input / textarea / select styling from CSS lecture */
+input[type="text"] {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 7px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 280px;
+}
+
+input[type="email"] {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 7px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 280px;
+}
+
+input[type="number"] {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 7px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 120px;
+}
+
+input[type="date"] {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 7px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+}
+
+textarea {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 8px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 340px;
+}
+
+select {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 7px 10px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 300px;
+}
+
+/* ── Submit / Reset buttons ───────────────────────────────── */
+input[type="submit"] {
+    background-color: #8b0000;
+    color: #ffffff;
+    border: 2px solid #cc0000;
+    padding: 9px 24px;
+    font-size: 11pt;
+    font-family: Helvetica, Courier, monospace;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+input[type="submit"]:hover {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+input[type="reset"] {
+    background-color: #3a3a3a;
+    color: #cccccc;
+    border: 2px solid #555555;
+    padding: 9px 24px;
+    font-size: 11pt;
+    font-family: Helvetica, Courier, monospace;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+/* ── Search input in sessions ─────────────────────────────── */
+#searchInput {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 2px solid #8b0000;
+    padding: 8px 14px;
+    font-size: 11pt;
+    font-family: Helvetica, serif;
+    width: 260px;
+}
+
+/* ── Search button ────────────────────────────────────────── */
+button {
+    background-color: #8b0000;
+    color: #ffffff;
+    border: 2px solid #cc0000;
+    padding: 8px 20px;
+    font-size: 11pt;
+    font-family: Helvetica, Courier, monospace;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #cc0000;
+}
+
+/* ── Like button ──────────────────────────────────────────── */
+.like-btn {
+    background-color: #2a2a2a;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    cursor: pointer;
+    font-size: 11pt;
+    padding: 4px 12px;
+    font-family: Helvetica, Courier, monospace;
+}
+
+/* ── Event detail paragraph ───────────────────────────────── */
+.event-detail {
+    margin-top: 8px;
+    background-color: #1a1a1a;
+    border-left: 4px solid #cc0000;
+    padding: 8px 14px;
+    font-size: 11pt;
+    font-style: italic;
+    color: #cccccc;
+}
+
+/* ── Details link ─────────────────────────────────────────── */
+.details-link {
+    color: #cc0000;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* ── Search label ─────────────────────────────────────────── */
+#searchLabel {
+    font-weight: bold;
+    color: #d4af37;
+    font-family: Helvetica, Courier, monospace;
+}
+
+/* ── Admin box ────────────────────────────────────────────── */
+.admin-box {
+    background-color: #242424;
+    border: 2px solid #8b0000;
+    padding: 24px 32px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.admin-box h2 {
+    font-family: Helvetica, Courier, monospace;
+    font-size: 16pt;
+    color: #cc0000;
+    font-weight: bold;
+    border-bottom: 2px solid #8b0000;
+    padding-bottom: 8px;
+    text-decoration: none;
+}
+
+.admin-msg {
+    font-weight: bold;
+    margin: 10px 0;
+    font-family: Helvetica, Courier, monospace;
+    font-size: 11pt;
+}
+
+.event-table td, .event-table th {
+    padding: 10px 14px;
+}
+
+/* ── Page heading fallback h1, h2 ─────────────────────────── */
+h1, h2 {
+    font-family: Helvetica, Courier, monospace;
+}
+
+h2 {
+    color: #cc0000;
+    font-size: 16pt;
+}
